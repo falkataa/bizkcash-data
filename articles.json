@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "slug": "productividad-ia",
+    "title": "Las 15 herramientas de IA que todo profesional necesita en 2025",
+    "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=900&q=80",
+    "date": "18 Jun 2025",
+    "readTime": "12 min",
+    "author": "Carlos Méndez",
+    "featured": true,
+    "content": "<p>Contenido del artículo aquí...</p>"
+  },
+  {
+    "id": 2,
+    "slug": "escritura-ia",
+    "title": "ChatGPT vs Claude vs Gemini para redactar",
+    "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900&q=80",
+    "date": "15 Jun 2025",
+    "readTime": "14 min",
+    "author": "Ana Ruiz",
+    "featured": true,
+    "content": "<p>Contenido del artículo aquí...</p>"
+  }
+]
